@@ -6,7 +6,7 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 22:10:05 by odaoud            #+#    #+#             */
-/*   Updated: 2026/12/11 00:45:18 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/13 23:44:56 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,10 @@ int	parse_number(t_data *st_data, char *str)
 {
 	if (!ft_isdigit(str[0]) && !((str[0] == '+' || str[0] == '-')
 			&& ft_isdigit(str[1])))
+		return (0);
 	st_data->number = ft_atoi(str);
+	if (st_data->number == 2147483648)
+		return (0);
 	return (1);
 }
 
@@ -73,6 +76,8 @@ void	parsing(t_data *st_data)
 				if (!fill_in_stack(st_data))
 					free_all(splits, st_data, 1);
 			}
+			else if (st_data->number == 2147483648)
+				free_all(splits, st_data, 1);
 			j++;
 		}
 		i++;

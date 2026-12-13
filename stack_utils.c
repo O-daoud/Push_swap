@@ -6,7 +6,7 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 19:27:36 by odaoud            #+#    #+#             */
-/*   Updated: 2026/12/11 00:45:43 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/14 02:07:41 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -84,3 +84,20 @@ t_dlnode	*new_node(t_data *st_data)
 	node->prev = NULL;
 	return (node);
 }
+
+void	print_stack(t_stack *s)
+{
+	t_dlnode	*node;
+
+	if (!s)
+		return ;
+	node = s->head;
+	while (node)
+	{
+		ft_putnbr_fd(node->num, 1);
+		ft_putchar_fd('\n', 1);
+		node = node->next;
+	}
+}
+
+

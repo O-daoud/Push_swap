@@ -6,7 +6,7 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 21:25:28 by odaoud            #+#    #+#             */
-/*   Updated: 2026/12/11 00:44:25 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/14 02:13:29 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 # define PUSH_SWAP_H
 # include <unistd.h>
 # include <stdlib.h>
-# include <limits.h>
 # include "libft/libft.h"
 
 typedef struct s_dlnode
@@ -31,11 +30,6 @@ typedef struct s_stack
 	int			size;
 }	t_stack;
 
-// typedef struct s_const
-// {
-// 	char 
-// }	t_const;
-
 typedef struct s_format
 {
 	int	simple;
@@ -50,8 +44,8 @@ typedef struct s_data
 {
 	t_format	st_format;
 	char		**input;
-	int			number;
-	float			disorder;
+	long			number;
+	float		disorder;
 	t_stack		st_a;
 	t_stack		st_b;
 }	t_data;
@@ -61,6 +55,7 @@ t_dlnode	*pop_front(t_stack *s);
 t_dlnode	*pop_back(t_stack *s);
 void		push_front(t_stack *s, t_dlnode *n);
 void		push_back(t_stack *s, t_dlnode *n);
+void		print_stack(t_stack *s);
 
 void		sa(t_stack *a, int print);
 void		sb(t_stack *b, int print);
@@ -79,5 +74,12 @@ void		free_all(char **words, t_data *st_data, int error);
 int			is_duplicate(t_data *st_data);
 int			fill_in_stack(t_data *st_data);
 void		parsing(t_data *st_data);
+
+void   disorder(t_data *st_data);
+
+int	is_valid(char *str);
+
+
+void	simple_sort(t_data *st_data);
 
 #endif

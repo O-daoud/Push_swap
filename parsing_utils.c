@@ -6,7 +6,7 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 00:36:12 by odaoud            #+#    #+#             */
-/*   Updated: 2026/12/12 00:36:12 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/13 21:53:56 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ int	fill_in_stack(t_data *st_data)
 	return (1);
 }
 
-int	is_valid(char *str) // still i need to check if the number is bigger than max int and lower than min int
+int	is_valid(char *str)
 {
 	int	i;
 
