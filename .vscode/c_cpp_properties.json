@@ -1,0 +1,15 @@
+{
+    "configurations": [
+        {
+            "name": "UCRT64 GCC",
+            "includePath": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/libft"
+            ],
+            "compilerPath": "C:/apps/c/ucrt64/bin/gcc.exe",
+            "cStandard": "c11",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}

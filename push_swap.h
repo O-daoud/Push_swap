@@ -14,7 +14,8 @@
 # define PUSH_SWAP_H
 # include <unistd.h>
 # include <stdlib.h>
-#include "libft/libft.h"
+# include <limits.h>
+# include "libft/libft.h"
 
 typedef struct s_dlnode
 {
@@ -50,6 +51,7 @@ typedef struct s_data
 	t_format	st_format;
 	char		**input;
 	int			number;
+	float			disorder;
 	t_stack		st_a;
 	t_stack		st_b;
 }	t_data;
@@ -74,5 +76,8 @@ void		rrr(t_stack *a, t_stack *b);
 
 void		free_stack(t_stack *s);
 void		free_all(char **words, t_data *st_data, int error);
+int			is_duplicate(t_data *st_data);
+int			fill_in_stack(t_data *st_data);
+void		parsing(t_data *st_data);
 
 #endif

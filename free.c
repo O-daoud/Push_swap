@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-void	free_stack(t_stack *s)
+void		free_stack(t_stack *s)
 {
 	t_dlnode	*cur;
 	t_dlnode	*next;
@@ -34,7 +34,7 @@ void	free_all(char **words, t_data *st_data, int error)
 	int	i;
 
 	i = 0;
-	while (words[i] != '\0')
+	while (words && words[i])
 	{
 		free(words[i]);
 		i++;
@@ -42,7 +42,9 @@ void	free_all(char **words, t_data *st_data, int error)
 	free(words);
 	if (error)
 	{
-		free_stack(&st_data.st_a);
+		free_stack(&st_data->st_a);
+		free_stack(&st_data->st_b);
 		write(2, "Error\n", 6);
+		exit(EXIT_FAILURE);
 	}
 }
