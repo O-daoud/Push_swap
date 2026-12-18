@@ -6,7 +6,7 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 21:25:28 by odaoud            #+#    #+#             */
-/*   Updated: 2026/12/14 02:13:29 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/18 21:48:54 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,7 @@ typedef struct s_dlnode
 	struct s_dlnode	*next;
 	struct s_dlnode	*prev;
 	int				num;
+	int				index_v;
 }	t_dlnode;
 
 typedef struct s_stack

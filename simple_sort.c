@@ -6,12 +6,13 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 23:48:19 by odaoud            #+#    #+#             */
-/*   Updated: 2026/12/14 02:41:34 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/18 19:55:25 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 #include <stdio.h>
+
 void	simple_sort(t_data *st_data)
 {
 	pb(&st_data->st_a, &st_data->st_b);
