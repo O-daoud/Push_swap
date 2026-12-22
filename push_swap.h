@@ -22,6 +22,8 @@ typedef struct s_dlnode
 	struct s_dlnode	*prev;
 	int				num;
 	int				index_v;
+	int				target_index;
+	int				cost;
 }	t_dlnode;
 
 typedef struct s_stack
